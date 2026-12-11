@@ -58,3 +58,4 @@ Station météo réalisée avec un ESP32. Elle mesure la température et l’hum
 - Équipe : Nicia
 - Membres : Alexia MEA , Bérenice KENNE , Ulrich TAGHO
 - Date : 11/12/2026
+- schema wokwi : https://wokwi.com/projects/483124110717362177
